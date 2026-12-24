@@ -1,0 +1,9 @@
+{
+  "name": "@registry/pattern-analyzer",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "vendoredFrom": "b0ed41f39c14c3aaead7a09412734905002c58ed"
+}
